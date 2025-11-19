@@ -1,0 +1,14 @@
+
+.difficulty_navigathion a {
+    color: #969696;
+    cursor: pointer;
+}
+
+.meal_navigathion a {
+    color: #969696;
+    cursor: pointer;
+}
+
+.active {
+  color: #404040 !important;
+}
